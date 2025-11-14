@@ -30,4 +30,5 @@ export interface MovieDetail {
   runtime?: number;
   release_date?: string;
   genres?: Genre[];
+  vote_average?: number;
 }

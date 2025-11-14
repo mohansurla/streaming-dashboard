@@ -7,14 +7,10 @@ export const metadata: Metadata = {
   description: "Movie streaming dashboard clone built with Next.js 14",
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children, }: {children: React.ReactNode;}) {
   return (
     <html lang="en">
-      <body className="min-h-screen text-white">
+      <body className="min-h-screen bg-neutral-900 text-white">
         <Header />
         <main className="pt-20">{children}</main>
       </body>

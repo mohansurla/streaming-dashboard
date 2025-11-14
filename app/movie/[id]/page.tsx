@@ -30,7 +30,7 @@ export default async function MovieDetailPage({ params }: PageProps) {
           <div className="w-full h-full bg-gray-800" />
         )}
 
-        <div className="absolute inset-0 bg-black/40" />
+        <div className="absolute inset-0 bg-black/50" />
         <h1 className="absolute bottom-6 left-6 text-4xl font-bold drop-shadow-lg">
           {movie.title}
         </h1>

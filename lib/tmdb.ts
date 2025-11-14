@@ -5,16 +5,16 @@ const BASE_URL = process.env.TMDB_BASE_URL || "https://api.themoviedb.org/3";
 
 export async function fetchPopularMovies(): Promise<MovieListResponse> {
 
-  const res = await fetch(`${BASE_URL}/movie/popular?api_key=${API_KEY}`);
-  if (!res.ok) throw new Error("Failed to fetch movies");
+  const res = await fetch(`${BASE_URL}/movie/popular?api_key=${API_KEY}`,{ next: { revalidate: 3600 } });
+  if (!res.ok) throw new Error("Failed to fetch movies list");
   return res.json();
 }
 
 
 export async function fetchMovieById(id: string): Promise<MovieDetail> {
 
-  const res = await fetch(`${BASE_URL}/movie/${id}?api_key=${API_KEY}`);
-  if (!res.ok) throw new Error("Failed to fetch movie details");
+  const res = await fetch(`${BASE_URL}/movie/${id}?api_key=${API_KEY}`,{ next: { revalidate: 3600 } });
+  if (!res.ok) throw new Error("Failed to fetch movie");
   return res.json();
 
 }

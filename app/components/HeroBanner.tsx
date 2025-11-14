@@ -20,7 +20,7 @@ export default function HeroBanner({ movie }: { movie: Movie }) {
         <div className="w-full h-full bg-gray-800" />
       )}
 
-      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"/>
+      <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent"/>
 
       <div className="absolute bottom-10 left-10 max-w-xl">
         <h1 className="text-2xl sm:text-5xl  font-bold drop-shadow-md">{movie.title}</h1>

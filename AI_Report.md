@@ -82,7 +82,6 @@ After understanding these concepts, I created my own loading and error component
 ## **3. Vercel Deployment Link**
 
 👉 **Live URL:**
-_(Replace this placeholder with your actual Vercel URL)_
 `https://streaming-dashboard-dun.vercel.app/`
 
 ---
@@ -90,7 +89,6 @@ _(Replace this placeholder with your actual Vercel URL)_
 ## **4. GitHub Repository Link**
 
 👉 **Repository:**
-_(Replace this with your GitHub repo link)_
 `https://github.com/mohansurla/streaming-dashboard`
 
 ---
